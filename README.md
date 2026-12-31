@@ -1,4 +1,4 @@
-# Hi, I'm Hussam Ghanem 👋
+# Hello, I'm Hussam Ghanem 👋
 
 **Information Technology Student at Arab Open University | Networks & Security**
 📍 Lebanon
