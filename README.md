@@ -27,10 +27,6 @@ I'm an IT student who likes finding out why the computer, the printer or the Wi-
 
 **Bachelor of Technology in Information Technology**, Arab Open University, Lebanon
 
-## 📜 Certification
-
-- Introduction to Cybersecurity Awareness
-
 ## 🌍 Languages
 
 Arabic (native or bilingual) · English (professional working)
